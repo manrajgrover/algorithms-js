@@ -105,6 +105,36 @@ describe('Linked List', () => {
     assert.deepStrictEqual(node.value, { t: 1 });
   });
 
+  it('should add node at index', () => {
+    const inst = new LinkedList();
+
+    inst.push(1);
+    inst.push(2);
+    inst.push(4);
+    inst.pushAtIndex(3, 1);
+    const node = inst.getNodeByIndex(1);
+    assert.deepStrictEqual(node.value, 3);
+  });
+
+  it('should add at beginning when index = 0', () => {
+    const inst = new LinkedList();
+
+    inst.push(2);
+    inst.push(3);
+    inst.push(4);
+    inst.pushAtIndex(0, 0);
+    const node = inst.getNodeByIndex(0);
+    assert.deepStrictEqual(node.value, 0);
+  });
+
+  it('should throw error if index out of bound while adding node', () => {
+    const inst = new LinkedList();
+
+    inst.push(1);
+    inst.push(2);
+    assert.throws(() => inst.pushAtIndex(4, 3), Error);
+  });
+
   it('should throw error if index out of bound while getting node', () => {
     const inst = new LinkedList();
 
