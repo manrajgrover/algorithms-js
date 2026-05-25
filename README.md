@@ -33,13 +33,17 @@ Library contains both algorithms as well as data structures:
 Currently, library supports following data structures:
 
 - [Doubly Linked List](https://github.com/manrajgrover/algorithms-js/blob/master/src/data-structures/doubly_linked_list.js)
+- [AVL Tree](https://github.com/manrajgrover/algorithms-js/blob/master/src/data-structures/avl_tree.js)
+- [Binary Search Tree](https://github.com/manrajgrover/algorithms-js/blob/master/src/data-structures/binary_search_tree.js)
 - [Fenwick Tree](https://github.com/manrajgrover/algorithms-js/blob/master/src/data-structures/fenwick_tree.js)
 - [Graph](https://github.com/manrajgrover/algorithms-js/blob/master/src/data-structures/graph.js)
 - [Heap](https://github.com/manrajgrover/algorithms-js/blob/master/src/data-structures/heap.js)
 - [Linked List](https://github.com/manrajgrover/algorithms-js/blob/master/src/data-structures/linked_list.js)
 - [Queue](https://github.com/manrajgrover/algorithms-js/blob/master/src/data-structures/queue.js)
+- [Segment Tree](https://github.com/manrajgrover/algorithms-js/blob/master/src/data-structures/segment_tree.js)
 - [Stack](https://github.com/manrajgrover/algorithms-js/blob/master/src/data-structures/stack.js)
 - [Trie](https://github.com/manrajgrover/algorithms-js/blob/master/src/data-structures/trie.js)
+- [Union Find](https://github.com/manrajgrover/algorithms-js/blob/master/src/data-structures/union_find.js)
 
 ### Algorithms
 Currently library supports following algorithms:
@@ -59,13 +63,24 @@ Various Searching algorithms:
 #### Sort
 Various Sorting algorithms:
 
+- [Bogo Sort](https://github.com/manrajgrover/algorithms-js/blob/master/src/algorithms/sort/bogo_sort.js)
 - [Bubble Sort](https://github.com/manrajgrover/algorithms-js/blob/master/src/algorithms/sort/bubble_sort.js)
 - [Count Sort](https://github.com/manrajgrover/algorithms-js/blob/master/src/algorithms/sort/count_sort.js)
 - [Heap Sort](https://github.com/manrajgrover/algorithms-js/blob/master/src/algorithms/sort/heap_sort.js)
 - [Insertion Sort](https://github.com/manrajgrover/algorithms-js/blob/master/src/algorithms/sort/insertion_sort.js)
 - [Merge Sort](https://github.com/manrajgrover/algorithms-js/blob/master/src/algorithms/sort/merge_sort.js)
 - [Quick Sort](https://github.com/manrajgrover/algorithms-js/blob/master/src/algorithms/sort/quick_sort.js)
+- [Radix Sort](https://github.com/manrajgrover/algorithms-js/blob/master/src/algorithms/sort/radix_sort.js)
 - [Selection Sort](https://github.com/manrajgrover/algorithms-js/blob/master/src/algorithms/sort/selection_sort.js)
+
+#### Graph
+Various Graph algorithms:
+
+- [Bellman-Ford](https://github.com/manrajgrover/algorithms-js/blob/master/src/algorithms/graph/bellman_ford.js)
+- [Dijkstra](https://github.com/manrajgrover/algorithms-js/blob/master/src/algorithms/graph/dijkstra.js)
+- [Kruskal](https://github.com/manrajgrover/algorithms-js/blob/master/src/algorithms/graph/kruskal.js)
+- [Prim](https://github.com/manrajgrover/algorithms-js/blob/master/src/algorithms/graph/prim.js)
+- [Topological Sort](https://github.com/manrajgrover/algorithms-js/blob/master/src/algorithms/graph/topological_sort.js)
 
 #### Math
 Various Math algorithms:
@@ -74,10 +89,13 @@ Various Math algorithms:
 - [Fast Exponentiation](https://github.com/manrajgrover/algorithms-js/blob/master/src/algorithms/math/fast_exp.js)
 - [GCD](https://github.com/manrajgrover/algorithms-js/blob/master/src/algorithms/math/gcd.js)
 - [LCM](https://github.com/manrajgrover/algorithms-js/blob/master/src/algorithms/math/lcm.js)
+- [Modular Inverse](https://github.com/manrajgrover/algorithms-js/blob/master/src/algorithms/math/modular_inverse.js)
+- [Sieve of Eratosthenes](https://github.com/manrajgrover/algorithms-js/blob/master/src/algorithms/math/sieve_of_eratosthenes.js)
 
 #### String
 Various String algorithms:
 
+- [KMP Search](https://github.com/manrajgrover/algorithms-js/blob/master/src/algorithms/string/kmp_search.js)
 - [Levenshtein Distance](https://github.com/manrajgrover/algorithms-js/blob/master/src/algorithms/string/levenshtein_distance.js)
 
 #### Geometry
@@ -124,7 +142,7 @@ $ npm run docs
 To build for browser, run
 
 ```sh
-$ npm run build-dev
+$ npm run dev
 ```
 
 ## Get in touch
